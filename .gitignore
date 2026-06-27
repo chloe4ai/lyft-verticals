@@ -30,6 +30,9 @@ yarn-error.*
 .DS_Store
 *.pem
 
+# local-only artifacts (LAN QR points to a private IP)
+expo-qr.png
+
 # local env files
 .env*.local
 

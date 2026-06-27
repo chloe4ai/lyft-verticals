@@ -1,13 +1,15 @@
 {
   "expo": {
-    "name": "lyft-verticals",
+    "name": "Lyft Verticals",
     "slug": "lyft-verticals",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "primaryColor": "#EA0B8C",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.prototype.lyftverticals"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,6 +21,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "baseUrl": "/lyft-verticals"
     }
   }
 }
